@@ -1,7 +1,0 @@
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\main.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\main.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\systems\InitiativeSystem.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\InitiativeSystem.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\systems\CombatSystem.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\CombatSystem.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\systems\AbilitySystem.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\AbilitySystem.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\systems\DeathSystem.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\DeathSystem.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\systems\RenderSystem.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\RenderSystem.obj
-C:\Users\luxsf\Desktop\GitHub\ECS System\src\simulation\Spawner.cpp;C:\Users\luxsf\Desktop\GitHub\ECS System\build\forge.dir\Debug\Spawner.obj
