@@ -1,0 +1,4 @@
+C:/Users/luxsf/Desktop/GitHub/ECS System/build/CMakeFiles/forge_core.dir
+C:/Users/luxsf/Desktop/GitHub/ECS System/build/CMakeFiles/forge.dir
+C:/Users/luxsf/Desktop/GitHub/ECS System/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/luxsf/Desktop/GitHub/ECS System/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "forge_core.dir\\Debug\\EntityManager.obj",
+            "outputs": [
+                "C:\\Users\\luxsf\\Desktop\\GitHub\\ECS System\\build\\Debug\\forge_core.pdb",
+                "forge_core.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
