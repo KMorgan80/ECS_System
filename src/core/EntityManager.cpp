@@ -1,33 +1,27 @@
 #include "core/EntityManager.hpp"
 
-uint32_t EntityManager::createID() {
-    if (!freeIDs.empty()) {
-        uint32_t id = freeIDs.back();
-        freeIDs.pop_back();
-        IDalive[id] = true;
+uint32_t EntityManager::create() {
+    if (!freeList_.empty()) {
+        const uint32_t id = freeList_.back();
+        freeList_.pop_back();
+        alive_[id] = true;
         return id;
     }
-    IDalive.push_back(true);
-    return nextID++;
+    alive_.push_back(true);
+    return nextID_++;
 }
 
-void EntityManager::destroyID(uint32_t id) {
-    if (id < IDalive.size() && IDalive[id]) {
-        aliveIDs[id] = false;
-        freeIDs.push_back(id);
+void EntityManager::destroy(uint32_t entity) {
+    if (entity < alive_.size() && alive_[entity]) {
+        alive_[entity] = false;
+        freeList_.push_back(entity);
     }
 }
 
-bool EntityManager::isAlive(uint32_t id) const {
-    return id < IDalive.size() && IDalive[id];
+bool EntityManager::isAlive(uint32_t entity) const {
+    return entity < alive_.size() && alive_[entity];
 }
 
-uint32_t EntityManager::getAliveCount() const {
-    uint32_t count = 0;
-    for (bool alive : IDalive) {
-        if (alive) {
-            count++;
-        }
-    }
-    return count;
+uint32_t EntityManager::liveCount() const {
+    return nextID_ - static_cast<uint32_t>(freeList_.size());
 }

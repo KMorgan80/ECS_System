@@ -1,0 +1,17 @@
+{
+  "_comment": "Example FORGE scenario file — JSON loading is planned for Phase 3.",
+  "mode": "pvp",
+  "delay_ms": 1000,
+  "heroes": [
+    { "name": "Aldric", "class": "warrior" },
+    { "name": "Syra",   "class": "mage"    },
+    { "name": "Vex",    "class": "rogue"   },
+    { "name": "Maren",  "class": "cleric"  }
+  ],
+  "enemies": [
+    { "name": "Gorath", "class": "warrior" },
+    { "name": "Zara",   "class": "mage"    },
+    { "name": "Krix",   "class": "rogue"   },
+    { "name": "Mord",   "class": "cleric"  }
+  ]
+}
